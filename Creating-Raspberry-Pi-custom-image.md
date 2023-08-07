@@ -1,4 +1,4 @@
-# 
+# Creating Raspberry Pi custom image
 
 ## Components
 - 32 GB SD card
@@ -9,3 +9,4 @@
 
 ## Installation
 - DietPi Installation guidehttps://dietpi.com/docs/install/
+
