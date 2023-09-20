@@ -1,5 +1,3 @@
-# Sensors main page
-
 ## Raspbarry Pi
 - [Pin Layout](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)
 
