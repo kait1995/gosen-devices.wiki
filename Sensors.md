@@ -1,7 +1,10 @@
-# Sensors and how to choose them
+# Sensors main page
+
+## Raspbarry Pi
+- [Pin Layout](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html)
 
 ## Moisture sensors
 Two kinds of moisture sensors
-- capacitive 
+- capacitive soil moisture sensor - 
+  - [Identify good soil moisture sensors](https://youtu.be/IGP38bz-K48?feature=shared&t=602)
 - Resistive soil moisture sensors - do not buy these because they use electrolysis and destroy itself  
-https://www.youtube.com/watch?v=IGP38bz-K48
