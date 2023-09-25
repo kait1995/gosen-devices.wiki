@@ -24,7 +24,7 @@ def connect():
 try:
     ip = connect()
     
-    # Set ip address of your host server that runs spring boot application
+    # Set an ip address of your host server that runs spring boot application
     # (e.g., "http://xxx.xxx.xxx.xxx:8080/v1/system/add").
     url = "http://{Host ip address here}:8080/v1/system/add"
     headers = {"Content-Type": "application/json"}
